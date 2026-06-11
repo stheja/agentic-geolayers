@@ -1,0 +1,1 @@
+Browser-based, highly flexible, agentic geolayer event mapping tool for visualizing search queries - digested and summarized by LLMs. Google-based connection/authentication with Google Drive and Sheets APIs for storage and database.
